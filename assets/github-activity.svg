@@ -204,18 +204,6 @@ Nov
 
 <rect
     x="90"
-    y="115"
-    width="11"
-    height="11"
-    rx="2"
-    fill="#161b22"
->
-<title>2025-12-01: 0 contributions</title>
-</rect>
-
-
-<rect
-    x="90"
     y="130"
     width="11"
     height="11"
@@ -4619,6 +4607,18 @@ Nov
     fill="#161b22"
 >
 <title>2026-11-30: 0 contributions</title>
+</rect>
+
+
+<rect
+    x="870"
+    y="130"
+    width="11"
+    height="11"
+    rx="2"
+    fill="#161b22"
+>
+<title>2026-12-01: 0 contributions</title>
 </rect>
 
 
