@@ -99,15 +99,6 @@ Fri
     y="88"
     class="text"
 >
-Dec
-</text>
-
-
-<text
-    x="105"
-    y="88"
-    class="text"
->
 Jan
 </text>
 
@@ -209,18 +200,6 @@ Nov
 >
 Dec
 </text>
-
-
-<rect
-    x="90"
-    y="145"
-    width="11"
-    height="11"
-    rx="2"
-    fill="#161b22"
->
-<title>2025-12-31: 0 contributions</title>
-</rect>
 
 
 <rect
@@ -4628,6 +4607,18 @@ Dec
     fill="#161b22"
 >
 <title>2026-12-30: 0 contributions</title>
+</rect>
+
+
+<rect
+    x="870"
+    y="160"
+    width="11"
+    height="11"
+    rx="2"
+    fill="#161b22"
+>
+<title>2026-12-31: 0 contributions</title>
 </rect>
 
 
